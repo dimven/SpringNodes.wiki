@@ -1,3 +1,4 @@
+This page is made possible thanks to the great work of Andreas Dieckmann and the <a href="https://github.com/CAAD-RWTH/ClockworkForDynamo">Clockwork</a> package
 
 
 - <a href="#beta">BETA</a>
