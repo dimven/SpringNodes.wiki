@@ -1,6 +1,7 @@
 Node name | Alternative
 :---:|:---:
 Object.Class|Object.Type (built-in)
+List.DropLast|List.DropLastItem (Clockwork)
 List.ShiftIndices+|List.ShiftIndices (fixed)
 ClosedCurve.Offset+(0.9)| N/A (merged)
 Floor-WallType.SetMaterial|FamilyType.SetCompoundLayerMaterial (Clockwork)
