@@ -14,4 +14,3 @@ Wall.WallType | Element.Type (Clockwork)
 - Standardize node categories
 - fix "FamilyType.Duplicate" (class FamilySymbol was renamed to FamilyType) or roll into Cw.
 - clean up "Floor-WallType.SetMaterial" (pad materials list) or roll into Cw.
-- "Element.AddVoidCut" works in cross-product mode only. Add lacing options.
