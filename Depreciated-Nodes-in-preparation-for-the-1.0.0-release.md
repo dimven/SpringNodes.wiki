@@ -17,3 +17,4 @@ Topography.ToPolySurface(py) | Mesh.ToPolySurface (manually convert topo to mesh
 - clean up "Floor-WallType.SetMaterial" (pad materials list) or roll into Cw.
 - Remove rvt dependencies from FilterByClass
 - Enable threading for meshToPS
+- Split Group & fix lines node into two nodes
