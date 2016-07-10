@@ -1,5 +1,5 @@
 Old Node Name | Alternative | Remarks
-:---:|:---:|:---:
+:-:|:-:|:-:
 Active View | Doc.ActiveView | node was renamed
 Object.Class | Object.Type | new built-in node
 List.ShiftIndices+ | List.ShiftIndices | the built-in node has been fixed
