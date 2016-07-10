@@ -13,4 +13,4 @@ Topography.ToPolySurface(py) | Mesh.ToPolySurface | manually extract the mesh fr
 Lines.Group&FixCorners | Geometry.GroupByDistance + LineLoop.Merge | functionality was split for greater versatility
 
 ###TO DO:
--remove Revit 2014 overloads
+- update node documentation
