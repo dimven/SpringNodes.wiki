@@ -11,6 +11,7 @@ Family/Wall/ FloorType.Duplicate | ElementType.Duplicate | "ElementType.Duplicat
 Wall.WallType | Element.Type | from the Clockwork package
 Topography.ToPolySurface(py) | Mesh.ToPolySurface | manually extract the mesh from the toposurface
 Lines.Group&FixCorners | Geometry.GroupByDistance + LineLoop.Merge | functionality was split for greater versatility
+Element.AddVoidCut | Element.CutGeometry | from the Clockwork package
 
 ###TO DO:
 - update node documentation
