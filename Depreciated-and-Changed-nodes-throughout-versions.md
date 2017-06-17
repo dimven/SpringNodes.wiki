@@ -1,4 +1,4 @@
-###Node changes for version 110.0.0
+### Node changes for version 110.0.0
 Old Node Name | Alternative | Remarks
 :-:|:-:|:-:
 Input.Wait | Passthrough | from the Clockwork package
@@ -6,7 +6,7 @@ Springs.Element.Copy | Element.CopyByVector| from the Clockwork package
 Springs.FamilyInstance.Rotation | Element.Location| from the Clockwork package
 
 
-###Node changes for version 100.0.0
+### Node changes for version 100.0.0
 Old Node Name | Alternative | Remarks
 :-:|:-:|:-:
 Active View | Doc.ActiveView | node was renamed
@@ -22,5 +22,5 @@ Topography.ToPolySurface(py) | Mesh.ToPolySurface | manually extract the mesh fr
 Lines.Group&FixCorners | Geometry.GroupByDistance + LineLoop.Merge | functionality was split for greater versatility
 Element.AddVoidCut | Element.CutGeometry | from the Clockwork package
 
-###TO DO:
+### TO DO:
 - update node documentation
