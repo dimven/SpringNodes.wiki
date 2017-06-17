@@ -1,5 +1,6 @@
 This page is made possible thanks to the great work of Andreas Dieckmann and the <a href="https://github.com/CAAD-RWTH/ClockworkForDynamo">Clockwork</a> package
 
+The node description was last updated prior to Dynamo 1.0
 
 - <a href="#beta">BETA</a>
 - <a href="#core">Core</a>
