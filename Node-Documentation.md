@@ -1,5 +1,7 @@
 This page is made possible thanks to the great work of Andreas Dieckmann and the <a href="https://github.com/CAAD-RWTH/ClockworkForDynamo">Clockwork</a> package
 
+The below is a snapshot from the 132.1.0 release:
+
 - <a href="#core">Core</a>
   - <a href="#core_file">File</a>
   - <a href="#core_list">List</a>
