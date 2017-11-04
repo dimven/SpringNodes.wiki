@@ -1,3 +1,12 @@
+### Node changes for version 132.1.0
+Old Node Name | Alternative | Remarks
+:-:|:-:|:-:
+ElementsOfCategory | Collector.AllElementsOf| Similar functionality, works with element types too
+Collector.FamilyInstances | Collector.AllElementsOf + Filter.ByClassName | provided limited functionality, easy to replicate
+Collector.FamilyTypes | Collector.AllElementsOf + Filter.ByClassName | provided limited functionality, easy to replicate
+Collector.FloorTypes | Collector.AllElementsOf + Filter.ByClassName | provided limited functionality, easy to replicate
+Collector.WallTypes | Collector.AllElementsOf + Filter.ByClassName | provided limited functionality, easy to replicate
+
 ### Node changes for version 110.0.0
 Old Node Name | Alternative | Remarks
 :-:|:-:|:-:
@@ -21,6 +30,3 @@ Wall.WallType | Element.Type | from the Clockwork package
 Topography.ToPolySurface(py) | Mesh.ToPolySurface | manually extract the mesh from the toposurface
 Lines.Group&FixCorners | Geometry.GroupByDistance + LineLoop.Merge | functionality was split for greater versatility
 Element.AddVoidCut | Element.CutGeometry | from the Clockwork package
-
-### TO DO:
-- update node documentation
