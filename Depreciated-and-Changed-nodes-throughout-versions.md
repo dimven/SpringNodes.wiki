@@ -1,3 +1,11 @@
+### Node changes for version 202.1.0
+Old Node Name | Alternative | Remarks
+:-:|:-:|:-:
+Springs.RankOutput| N/A | The node provided little or no benefits
+Springs.NullGetParameter | N/A | Improvements to 2.0 made this node useless
+Springs.NullSetParameter | N/A | Improvements to 2.0 made this node useless
+Springs.SelectEdges | Select Edges | Use the built in UI node
+
 ### Node changes for version 132.1.0
 Old Node Name | Alternative | Remarks
 :-:|:-:|:-:
